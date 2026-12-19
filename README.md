@@ -11,7 +11,7 @@ Professor: Carlo S. Villalona, LPT, PhD
 - `index.html`: the course site (about, professor, start here, one-month calendar, module guides, grading, policies, readings, research resources, consultation)
 - `tasks.html`: every graded task with its steps, deadline, file name and rubric
 - `scores.html`: My Scores (student number + private access code), read from the Class Tracker through an Apps Script web app
-- `assets/course.js`: set `SESSION1 = 'YYYY-MM-DD'` to show real dates beside every "Day N"
+- `assets/course.js`: optional date helper (dates are now written into the pages)
 - `assets/hero.jpg`, `assets/hero-sm.jpg`: banner (full size and mobile); `assets/professor.jpg`: portrait
 - `assets/season.js`: seasonal banner decorations
 - `.nojekyll`: tells GitHub Pages to serve the files as they are
