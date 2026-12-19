@@ -86,7 +86,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;font-family:var(--display
 <header class="hero">
   <p class="code">PHDENG 3317 · CONSTRUCTS OF IDENTITY</p>
   <h1>My Scores</h1>
-  <p>Your rubric scores, your professor's feedback, and your period grades</p>
+  <p>Your scores, your professor's feedback, and your term grades</p>
 </header>
 
 <main><div class="wrap">
@@ -155,8 +155,8 @@ var API = '%%API%%';
       h+='<div class="card"><div class="lbl">'+esc(lab(p))+' grade</div>'+
          '<div class="num">'+pct(p.grade)+(p.equivalent?'<small>'+esc(p.equivalent)+'</small>':'')+'</div>'+statusPill(p)+
          (p.grade!==null&&p.grade<d.passing?' <span class="pill low">Below '+esc(d.passing)+'%</span>':'')+
-         '<p>'+(p.status==='complete'?'Class standing (70%) and the '+esc(p.name)+' Examination (30%) are both recorded.'
-            :p.status==='running'?'Based on the work graded so far. The '+esc(p.name)+' Examination is not recorded yet.'
+         '<p>'+(p.status==='complete'?'Tasks (70%) and the '+esc(p.name)+' Examination (30%) are both recorded.'
+            :p.status==='running'?'The '+esc(p.name)+' Examination is not recorded yet, so the term grade is not final. '+(p.groups[0]&&p.groups[0].value!=null?'Tasks average so far: '+n1(p.groups[0].value)+'.':'')
             :'Nothing has been graded yet for this period.')+'</p></div>';
     });
     if(d.final){
@@ -170,9 +170,9 @@ var API = '%%API%%';
     h+='</div><div id="term"></div>';
 
     h+='<details class="how card"><summary>How your grade is computed</summary>'+
-       '<ul><li>Each task is scored with its analytic rubric. Each criterion is rated 4, 3, 2 or 1, and the task score (out of 100) is the weighted average.</li>'+
-       '<li>Each period: <b>assignments, participation and seminar leadership 20%</b> + <b>research outputs 50%</b> + <b>major examination 30%</b>.</li>'+
-       '<li>The weighted score is converted to the University scale: Grade % = 60 + 40 × (score ÷ 100). Proficient across the board (75) earns 90.</li>'+
+       '<ul><li>Each task and the performance task is scored out of 100 points with its rubric.</li>'+
+       '<li>Each term: <b>Tasks 70%</b> (the average of the term\'s tasks; the Final term includes the Performance Task) + <b>Examination 30%</b> (50 multiple-choice points + 50 essay points).</li>'+
+       '<li>The weighted score is converted to the University scale: Grade % = 60 + 40 × (score ÷ 100). A term score of 75 earns 90.</li>'+
        '<li>A blank means not graded yet. The final grade is (Midterm + Final term) ÷ 2. The lowest passing grade for PhD is '+esc(d.passing)+'% (1.75).</li></ul>'+
        '<p>See a score that looks wrong? Message your professor on MS Teams with the task name.</p></details>';
 
