@@ -261,6 +261,17 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.86em;backgroun
 .creds li{padding:7px 0;border-bottom:1px solid var(--line)}
 .creds li span{display:block;font-family:var(--display);font-size:14px;color:var(--muted)}
 
+/* learner profile */
+.lp{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:start}
+.lp ol.steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:14px}
+.lp ol.steps li{counter-increment:s;position:relative;padding:18px 20px 18px 64px;background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
+.lp ol.steps li::before{content:counter(s);position:absolute;left:18px;top:16px;width:32px;height:32px;border-radius:50%;background:var(--plum);color:#fff;font-family:var(--display);font-weight:700;display:grid;place-items:center}
+.lp ol.steps h3{margin:0 0 6px}
+.lp ol.steps p{margin:0 0 12px;color:var(--muted);font-size:16px}
+.lp ol.steps p:last-child{margin-bottom:0}
+.lp .btns{margin-top:4px}
+.lp code{font-size:15px;background:var(--gold-soft);padding:1px 6px;border-radius:6px;word-break:break-all}
+@media (max-width:860px){.lp{grid-template-columns:1fr}}
 /* profile */
 .profile{display:grid;grid-template-columns:1fr 1.1fr;gap:28px;align-items:start}
 .sheet{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px}
@@ -601,6 +612,7 @@ footer p{margin:0;max-width:52em}
       <li><a href="#about">About</a></li>
       <li><a href="#professor">Professor</a></li>
       <li><a href="#start">Start here</a></li>
+      <li><a href="#profile">Learner Profile</a></li>
       <li><a href="#calendar">Calendar</a></li>
       <li><a href="#modules">Modules</a></li>
       <li><a href="#grading">Grading</a></li>
@@ -757,6 +769,11 @@ footer p{margin:0;max-width:52em}
       <p>How 18 weeks of content fit into four live sessions and one month of guided independent study.</p>
       <span class="go">Open the course map</span>
     </a>
+    <a class="doc" href="#profile">
+      <h3>Learner and Research Profile</h3>
+      <p>Your first task: a one-page fillable form about your background and research plan. Submit it before Session 1 if you can.</p>
+      <span class="go">Get the profile</span>
+    </a>
     <a class="doc" href="https://docs.google.com/document/d/1wi-O_DwB7t7JiRmCxwCKE17hc29KPPDdFHhPxDnhSe4/view" target="_blank" rel="noopener">
       <h3>Course Syllabus Overview</h3>
       <p>The course description, learning outcomes, coverage by week, grading system, policies and references.</p>
@@ -792,6 +809,41 @@ footer p{margin:0;max-width:52em}
       <p>Message your professor on MS Teams, or book an online consultation about your research topic.</p>
       <span class="go">See consultation hours</span>
     </a>
+  </div>
+</div></section>
+
+<!-- ============ LEARNER PROFILE ============ -->
+<section id="profile"><div class="wrap">
+  <div class="head">
+    <h2>Learner and Research Profile</h2>
+    <p>This one-page form helps your professor get to know your academic background, research interests and expectations, and plan your consultation and feedback around your study. It informs Task 1, Task 2, the Performance Task and Task 4.</p>
+  </div>
+  <div class="lp">
+    <ol class="steps">
+      <li>
+        <h3>Download the form</h3>
+        <p>Open the PDF and download a copy to your computer.</p>
+        <div class="btns"><a class="btn dark" href="https://drive.google.com/file/d/1jgJetLXOReb9p-fEzHXCLXucWUQYutMQ/view?usp=drivesdk" target="_blank" rel="noopener">Download the profile (PDF)</a></div>
+      </li>
+      <li>
+        <h3>Fill it in and save</h3>
+        <p>Open it in Adobe Acrobat Reader or another PDF reader that supports fillable forms. Type in the boxes, then save it as:</p>
+        <p><code>PHDENG3317-Profile-Surname-Firstname.pdf</code></p>
+      </li>
+      <li>
+        <h3>Upload your file</h3>
+        <p>Upload your saved form to the submission folder. Upload only your own file, and please do not open, rename or move anyone else’s.</p>
+        <div class="btns"><a class="btn line" href="https://drive.google.com/drive/folders/1QqnFlNFTxsPicXh4b00ng9d69SH9X8Gw" target="_blank" rel="noopener">Open the upload folder</a></div>
+      </li>
+    </ol>
+    <div class="pol">
+      <h3>When it is due</h3>
+      <p>Submit it <b>before Session 1</b> if you can. The latest you may submit is <span class="due">Mon, 28 Dec 2026, 11:59 PM</span>, before you book your research topic consultation.</p>
+      <h3 style="margin-top:20px">Why it matters</h3>
+      <p>Your answers on positionality, readiness and your research plan shape the feedback you get on your tasks and your 15-minute consultation.</p>
+      <h3 style="margin-top:20px">Your privacy</h3>
+      <p style="margin:0">Under the Data Privacy Act of 2012 (RA 10173), your answers are used only for advising and feedback in PHDENG 3317 and are not shared outside the course.</p>
+    </div>
   </div>
 </div></section>
 
