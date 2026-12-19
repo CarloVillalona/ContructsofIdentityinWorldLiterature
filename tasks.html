@@ -1,0 +1,642 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="author" content="Carlo S. Villalona, LPT, PhD">
+<meta name="robots" content="noindex">
+<meta name="description" content="Graded tasks and rubrics for PHDENG 3317 Constructs of Identity in World Literature.">
+<title>Tasks and rubrics · PHDENG 3317</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cinzel+Decorative:wght@700;900&family=Public+Sans:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --plum:#5c0f1c;        /* hero and footer ground */
+  --plum-2:#74182a;
+  --ink:#241517;
+  --muted:#6a5759;
+  --paper:#ffffff;
+  --card:#ffffff;
+  --line:#e7d8d6;
+  --marigold:#f2b705;    /* live sessions, primary actions */
+  --teal-soft:#f8efee;   /* pale maroon tint for notes */
+  --gold-soft:#fdf1cf;
+  --display:"Public Sans",system-ui,sans-serif;
+  --head:"Source Serif 4",Georgia,serif;
+  --body:"Source Serif 4",Georgia,serif;
+  --r:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.62;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--head);line-height:1.12;margin:0;letter-spacing:-.012em}
+p{margin:0 0 1em}
+a{color:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--marigold);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+/* ---------- nav ---------- */
+.nav{position:sticky;top:0;z-index:20;background:rgba(92,15,28,.97);backdrop-filter:blur(8px);color:#fff}
+.nav .wrap{display:flex;align-items:center;gap:14px;height:56px}
+.nav .brand{font-family:var(--display);font-weight:700;text-decoration:none;white-space:nowrap}
+.nav ul{display:flex;gap:2px;list-style:none;margin:0 0 0 auto;padding:0;overflow-x:auto;scrollbar-width:none}
+.nav ul::-webkit-scrollbar{display:none}
+.nav li a{display:block;padding:7px 9px;border-radius:999px;font-family:var(--display);font-size:14px;text-decoration:none;color:#f4e0dd;white-space:nowrap}
+.nav li a:hover{color:#fff;background:rgba(255,255,255,.1)}
+.nav li a.on{background:var(--marigold);color:var(--plum)}
+
+/* ---------- hero ---------- */
+.hero{background:var(--plum);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:40px;align-items:center;padding-top:72px;padding-bottom:64px}
+.hero .course{font-family:var(--display);font-size:16px;color:#f1d9d6;margin-bottom:22px}
+.hero .course b{color:var(--marigold);font-weight:700}
+.hero h1{font-size:clamp(2.4rem,5vw,3.9rem);font-weight:700;letter-spacing:-.02em}
+.hero h1 span{display:block}
+.hero h1 .l2{color:var(--marigold)}
+.hero .lede{font-size:1.15rem;color:#f8eae8;max-width:34em;margin:26px 0 30px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;font-family:var(--display);font-weight:700;font-size:16px;text-decoration:none;padding:13px 22px;border-radius:999px;border:2px solid transparent;cursor:pointer}
+.btn.solid{background:var(--marigold);color:var(--plum)}
+.btn.solid:hover{background:#ffc933}
+.btn.ghost{border-color:rgba(255,255,255,.4);color:#fff}
+.btn.ghost:hover{border-color:#fff}
+.btn.dark{background:var(--plum);color:#fff}
+.btn.dark:hover{background:var(--plum-2)}
+.btn.line{border-color:var(--plum);color:var(--plum);background:transparent}
+.btn.line:hover{background:var(--plum);color:#fff}
+
+.onion{width:100%;max-width:440px;justify-self:end}
+.onion text{font-family:var(--display);font-size:13px;fill:#fff}
+.onion .cap{font-size:12px;fill:#f1d9d6}
+.onion circle{transform-origin:220px 220px;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}
+.onion circle:nth-of-type(2){animation-delay:.08s}
+.onion circle:nth-of-type(3){animation-delay:.16s}
+.onion circle:nth-of-type(4){animation-delay:.24s}
+.onion circle:nth-of-type(5){animation-delay:.32s}
+@keyframes grow{from{transform:scale(.2);opacity:0}to{transform:scale(1);opacity:1}}
+@media (prefers-reduced-motion:reduce){.onion circle{animation:none}html{scroll-behavior:auto}}
+
+.notice{background:var(--gold-soft);border-bottom:1px solid #ecd48a;color:var(--ink)}
+.notice .wrap{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;padding-top:16px;padding-bottom:16px;font-size:16.5px;line-height:1.45}
+.notice strong{font-family:var(--display);color:var(--plum)}
+.facts{background:var(--plum-2);color:#fff;border-top:4px solid var(--marigold)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.facts div{padding:22px 20px 22px 0;border-right:1px solid rgba(255,255,255,.14);margin-right:20px}
+.facts div:last-child{border:0;margin:0}
+.facts dt{font-family:var(--display);font-size:14px;color:#f1d9d6;margin-bottom:4px}
+.facts dd{margin:0;font-family:var(--display);font-weight:600;font-size:17px;line-height:1.3}
+dl{margin:0}
+
+/* ---------- sections ---------- */
+section{padding:84px 0 12px}
+.head{max-width:44em;margin-bottom:34px}
+.head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:700;margin-bottom:12px}
+.head p{color:var(--muted);margin:0}
+h3{font-size:1.3rem;font-weight:700}
+.tag{display:inline-block;font-family:var(--display);font-size:13.5px;font-weight:700;padding:3px 11px;border-radius:999px;line-height:1.5}
+.tag.live{background:var(--marigold);color:var(--plum)}
+.tag.self{background:#fff;color:var(--plum);box-shadow:inset 0 0 0 1.5px var(--plum)}
+.tag.due{background:var(--plum);color:#fff}
+.tag.a{background:var(--gold-soft);color:var(--plum)}
+.tag.b{background:var(--gold-soft);color:var(--plum)}
+.tag.c{background:var(--gold-soft);color:var(--plum)}
+
+/* start here */
+.start{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:16px}
+.doc{box-shadow:0 1px 0 var(--line);display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;text-decoration:none;transition:border-color .15s,transform .15s}
+.doc:hover{border-color:var(--plum);transform:translateY(-2px)}
+.doc h3{margin-bottom:8px}
+.doc p{font-size:16px;color:var(--muted);margin:0 0 18px}
+.doc .go{margin-top:auto;font-family:var(--display);font-weight:700;font-size:15px;color:var(--plum);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--marigold);text-decoration-thickness:2px}
+.doc.first{grid-row:span 2;background:var(--plum);color:#fff;border-color:var(--plum);justify-content:flex-end;min-height:300px}
+.doc.first h3{font-size:2rem}
+.doc.first p{color:#f4e0dd;font-size:17px}
+.doc.first .go{color:var(--marigold)}
+.doc.first .n{font-family:var(--display);font-size:15px;color:var(--marigold);margin-bottom:auto}
+
+/* schedule */
+.weeks{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.week{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.week header{padding:18px 20px 14px;border-bottom:1px solid var(--line)}
+.week header .wk{font-family:var(--head);font-weight:700;font-size:1.5rem}
+.week header .dt{font-family:var(--display);font-size:15px;color:var(--muted)}
+.week h4{font-size:1.05rem;font-weight:700;line-height:1.25;margin-top:10px}
+.slot{padding:14px 20px;border-bottom:1px dashed var(--line);font-size:16px;line-height:1.45}
+.slot:last-child{border:0}
+.slot .when{font-family:var(--display);font-size:14px;color:var(--muted);display:block;margin:6px 0 2px}
+.slot.liveb{background:var(--gold-soft)}
+.slot.dueb{background:#fcf7f6;margin-top:auto}
+.slot.dueb .tag{border-radius:8px;margin-bottom:4px}
+.slot b{font-family:var(--display)}
+.exams{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.exam{background:var(--plum);color:#fff;border-radius:var(--r);padding:22px 24px}
+.exam h3{margin:12px 0 4px;font-size:1.4rem}
+.exam .xd{margin:0;font-family:var(--display);color:var(--marigold);font-weight:600}
+.key{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:18px;font-family:var(--display);font-size:15px;color:var(--muted)}
+
+/* modules */
+.mods{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.mod{display:grid;grid-template-columns:64px 1fr auto auto;gap:18px;align-items:center;padding:18px 22px;border-bottom:1px solid var(--line);text-decoration:none}
+.mod:last-child{border:0}
+.mod:hover{background:#fdf9f8}
+.mod .no{font-family:var(--head);font-weight:700;font-size:1.7rem;color:var(--plum)}
+.mod .t{font-family:var(--head);font-weight:700;font-size:1.1rem;line-height:1.25}
+.mod .s{font-size:15.5px;color:var(--muted);display:block;font-family:var(--body);font-weight:400;margin-top:3px}
+.mod .open{font-family:var(--display);font-weight:700;font-size:15px;color:var(--plum);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--marigold);text-decoration-thickness:2px}
+.mod.zero,.mod.zero:hover{background:var(--gold-soft)}
+.wkrow{padding:10px 22px;background:#f6eceb;font-family:var(--display);font-weight:700;font-size:15px;border-bottom:1px solid var(--line)}
+
+/* tasks */
+.tasks{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.task{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.task .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:10px}
+.task .pct{font-family:var(--head);font-weight:700;font-size:2rem;color:var(--plum);white-space:nowrap}
+.task h3{margin-bottom:10px}
+.task p{font-size:16.5px}
+.task .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.note{background:var(--teal-soft);border-radius:var(--r);padding:18px 22px;margin-top:16px;font-size:16.5px}
+.note b{font-family:var(--display)}
+
+/* conference */
+.conf{background:var(--plum);color:#fff;margin-top:84px;padding:84px 0}
+.conf .head p{color:#f4e0dd}
+.strands{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:28px}
+.strand{background:#fff;color:var(--ink);border-radius:var(--r);padding:24px;display:flex;flex-direction:column}
+.strand .who{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-family:var(--display);font-size:15px;color:var(--muted)}
+.strand h3{margin-bottom:10px;font-size:1.2rem;line-height:1.2}
+.strand p{font-size:16px}
+.strand details{margin:0 0 16px;font-size:15.5px}
+.strand summary{font-family:var(--display);font-weight:700;cursor:pointer;color:var(--plum)}
+.strand ol{margin:10px 0 0;padding-left:20px}
+.strand li{margin-bottom:6px}
+.strand .btn{margin-top:auto;text-align:center;font-size:15px;padding:11px 16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.two>*,.three>*{min-width:0}
+.panel code{overflow-wrap:anywhere}
+.panel{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:var(--r);padding:26px}
+.panel h3{margin-bottom:14px}
+.run{list-style:none;margin:0;padding:0;font-size:16px}
+.run li{display:grid;grid-template-columns:104px 1fr;gap:12px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.run li:last-child{border:0}
+.run .tm{font-family:var(--display);font-weight:700;color:var(--marigold)}
+.rules{margin:0;padding-left:20px;font-size:16.5px}
+.rules li{margin-bottom:8px}
+.rub{width:100%;border-collapse:collapse;font-size:16px}
+.rub td{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.rub td:last-child{text-align:right;font-family:var(--display);font-weight:700;color:var(--marigold);width:56px}
+.rub tr:last-child td{border:0;font-family:var(--display);font-weight:700}
+.fine{margin:16px 0 0;font-size:16px}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.86em;background:rgba(255,255,255,.12);padding:2px 7px;border-radius:6px}
+
+/* ---------- about, outcomes, the field ---------- */
+.about{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:start}
+.about .prose p{max-width:38em}
+.about .prose p:first-child{font-size:1.18rem;line-height:1.55}
+.aside{border-left:4px solid var(--marigold);padding:4px 0 4px 22px}
+.aside h3{font-size:1.1rem;margin-bottom:8px}
+.aside p{font-size:16.5px}
+.aside ul{margin:0 0 18px;padding-left:18px;font-size:16px}
+.aside li{margin-bottom:4px}
+.sub{font-size:1.45rem;font-weight:700;margin:52px 0 8px}
+.subp{color:var(--muted);max-width:44em;margin:0 0 22px}
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.level{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--plum);border-radius:var(--r);padding:22px 24px}
+.level .lv{font-family:var(--display);font-size:14px;font-weight:700;color:var(--muted)}
+.level h3{margin:4px 0 8px}
+.level p{margin:0;font-size:16.5px}
+.chain{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:20px 0 0;padding:0;font-family:var(--display);font-weight:700;font-size:15px}
+.chain li{background:var(--plum);color:#fff;padding:9px 16px;border-radius:999px;display:flex;align-items:center}
+.chain li:not(:last-child)::after{content:"";width:0;height:0;border:5px solid transparent;border-left:7px solid var(--marigold);margin-left:10px;margin-right:-8px}
+.chain li:last-child{background:var(--marigold);color:var(--plum)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0;font-family:var(--display);font-size:14.5px}
+.chips li{border:1px solid var(--line);border-radius:999px;padding:6px 14px;background:#fff}
+.clos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 40px;border-top:1px solid var(--line)}
+.clos li{display:grid;grid-template-columns:74px 1fr;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
+.clos .n{font-family:var(--display);font-weight:700;font-size:14px;color:var(--plum);background:var(--gold-soft);border-radius:8px;padding:4px 0;text-align:center;align-self:start}
+.clos b{font-family:var(--head);font-size:1.08rem;display:block;margin-bottom:2px}
+.clos span{font-size:16px;color:#3d2c2e}
+.themes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.theme{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 24px}
+.theme .lv{font-family:var(--display);font-size:14px;font-weight:700;color:var(--muted)}
+.theme h3{font-size:1.12rem;line-height:1.25;margin:4px 0 10px}
+.theme ul{margin:0;padding-left:18px;font-size:15.5px;line-height:1.5}
+.theme li{margin-bottom:5px}
+.qs{margin:0;padding-left:26px;columns:2;column-gap:44px;font-size:16.5px}
+.qs li{break-inside:avoid;margin-bottom:12px;padding-left:4px}
+.qs li::marker{font-family:var(--display);font-weight:700;color:var(--plum)}
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:99px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl li{display:grid;grid-template-columns:76px 1fr;gap:48px;padding:0 0 22px;position:relative}
+.tl li::before{content:"";position:absolute;left:93px;top:8px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--plum)}
+.tl li.pivot::before{background:var(--marigold)}
+.tl .yr{font-family:var(--head);font-weight:700;font-size:1.35rem;color:var(--plum);text-align:right;line-height:1.3}
+.tl b{font-family:var(--head);font-size:1.08rem;display:block}
+.tl span{font-size:16px;color:#3d2c2e;display:block;max-width:44em}
+.scholars{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 36px}
+.scholars h3{font-size:1.05rem;padding-bottom:8px;border-bottom:2px solid var(--plum);margin-bottom:10px}
+.scholars ul{list-style:none;margin:0;padding:0;font-size:15.5px;line-height:1.45}
+.scholars li{padding:6px 0;border-bottom:1px solid var(--line)}
+.scholars li b{font-family:var(--display);font-weight:600;display:block}
+.scholars li span{color:var(--muted)}
+.bm{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.45;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.bm th{font-family:var(--display);font-size:14px;text-align:left;background:var(--plum);color:#fff;padding:12px 16px}
+.bm td{padding:12px 16px;border-top:1px solid var(--line);vertical-align:top}
+.bm td:first-child{font-family:var(--display);font-weight:600;width:27%}
+.bm .loc{background:#fcf7f6;font-family:var(--display);font-weight:700;font-size:14px;color:var(--plum)}
+.bmnote{font-size:15px;color:var(--muted);margin:10px 0 0}
+.regs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+
+/* professor */
+.prof{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:start}
+.portrait{position:relative;margin:0 14px 14px 0}
+.portrait::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:3px solid var(--marigold);border-radius:var(--r)}
+.portrait img{position:relative;display:block;width:100%;height:auto;border-radius:var(--r);background:var(--plum)}
+.prof .role{font-family:var(--display);font-weight:600;color:var(--plum);margin:6px 0 18px}
+.prof h3.nm{font-size:1.9rem}
+.prof .bio p{max-width:40em}
+.creds{display:grid;grid-template-columns:1fr 1fr;gap:28px 40px;margin-top:26px}
+.creds h4{font-family:var(--display);font-size:14px;font-weight:700;color:var(--muted);letter-spacing:0;margin-bottom:10px;padding-bottom:8px;border-bottom:2px solid var(--plum)}
+.creds ul{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.45}
+.creds li{padding:7px 0;border-bottom:1px solid var(--line)}
+.creds li span{display:block;font-family:var(--display);font-size:14px;color:var(--muted)}
+
+/* profile */
+.profile{display:grid;grid-template-columns:1fr 1.1fr;gap:28px;align-items:start}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.sheet h3{margin-bottom:14px}
+.fields{list-style:none;margin:0;padding:0;columns:2;column-gap:28px;font-size:16px}
+.fields li{break-inside:avoid;padding:8px 0;border-bottom:1px solid var(--line)}
+.steps{margin:0 0 22px;padding-left:22px}
+.steps li{margin-bottom:8px}
+.profile .note{margin-top:24px}
+
+/* readings */
+.read details{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin-bottom:12px}
+.read summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 24px;font-family:var(--display);font-weight:700;font-size:1.15rem}
+.read summary::-webkit-details-marker{display:none}
+.read summary small{font-weight:400;font-size:15px;color:var(--muted)}
+.read summary::after{content:"+";font-size:1.6rem;font-weight:400;color:var(--plum);line-height:1}
+.read details[open] summary::after{content:"\2212"}
+.read ol{margin:0;padding:0 24px 18px 46px;font-size:16.5px}
+.read li{padding:10px 0;border-top:1px solid var(--line)}
+.read li a{font-family:var(--display);font-weight:700;font-size:15px;color:var(--plum);text-underline-offset:4px;text-decoration-color:var(--marigold);text-decoration-thickness:2px}
+.read .opt{font-family:var(--display);font-size:13.5px;color:var(--muted)}
+
+/* grading */
+.bars{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 26px}
+.bar{display:grid;grid-template-columns:minmax(220px,1.3fr) 2fr 56px;gap:18px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.bar:last-child{border:0}
+.bar .nm{font-family:var(--head);font-weight:700;font-size:1.02rem;line-height:1.25}
+.bar .nm small{display:block;font-family:var(--body);font-weight:400;font-size:15px;color:var(--muted)}
+.bar .track{height:14px;background:#f6eceb;border-radius:999px;overflow:hidden}
+.bar .track i{display:block;height:100%;background:var(--plum);border-radius:999px}
+.bar.big .track i{background:var(--marigold)}
+.bar .v{font-family:var(--head);font-weight:700;font-size:1.3rem;text-align:right}
+.stds{columns:2;column-gap:40px;margin:14px 0 0;padding-left:20px;font-size:16.5px}
+.stds li{break-inside:avoid;margin-bottom:6px}
+
+/* policies */
+.pols{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pol{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;font-size:16.5px}
+.pol h3{margin-bottom:12px}
+.pol ul{margin:0;padding-left:20px}
+.pol li{margin-bottom:8px}
+.pol b{font-family:var(--display)}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:10px;background:#f6eceb;border-radius:10px;padding:10px 12px;margin:0 0 14px;font-family:var(--display);font-size:15px;word-break:break-all}
+.mail button{font-family:var(--display);font-weight:700;font-size:14px;border:0;background:var(--plum);color:#fff;border-radius:999px;padding:6px 14px;cursor:pointer}
+
+/* quote and footer */
+.quote{padding:96px 0}
+.quote blockquote{margin:0;max-width:22em;font-family:var(--head);font-weight:600;font-size:clamp(1.6rem,3.6vw,2.6rem);line-height:1.16;letter-spacing:-.02em}
+.quote blockquote mark{background:linear-gradient(transparent 62%,var(--marigold) 62%);color:inherit}
+.quote cite{display:block;margin-top:20px;font-style:normal;font-family:var(--display);font-size:15px;color:var(--muted)}
+footer{background:var(--plum);color:#f1d9d6;padding:36px 0;font-size:15.5px}
+footer p{margin:0;max-width:52em}
+
+@media (max-width:920px){
+  .hero .wrap{grid-template-columns:1fr;padding-top:48px}
+  .onion{justify-self:start;max-width:340px}
+  .facts .wrap{grid-template-columns:1fr 1fr}
+  .facts div{border:0;margin:0;padding:16px 12px 16px 0}
+  .prof,.creds,.about,.levels,.clos,.themes,.scholars,.regs,.start,.weeks,.exams,.tasks,.strands,.two,.profile,.pols{grid-template-columns:1fr}
+  .doc.first{grid-row:auto;min-height:0}
+  .doc.first .n{margin-bottom:28px}
+  .mod{grid-template-columns:44px 1fr;gap:6px 14px}
+  .mod .tag,.mod .open{grid-column:2;justify-self:start}
+  .bar{grid-template-columns:1fr 52px}
+  .bar .track{grid-column:1/-1;grid-row:2}
+  .portrait{max-width:260px}
+  .fields,.stds,.qs{columns:1}
+  .tl::before{left:63px}.tl li{grid-template-columns:48px 1fr;gap:34px}.tl li::before{left:57px}.tl .yr{font-size:1.05rem}
+  .bm thead{display:none}.bm,.bm tbody,.bm tr,.bm td{display:block;width:100%!important}.bm td{border-top:0;padding:4px 16px}.bm tr{border-top:1px solid var(--line);padding:10px 0}
+  section{padding-top:60px}
+  .nav .brand{display:none}
+  .nav ul{margin-left:-8px}
+}
+@media (max-width:480px){body{font-size:17px}.wrap{padding:0 16px}.facts .wrap{grid-template-columns:1fr}}
+
+/* ---------- additions for MAEEMNGT 2211 ---------- */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero.banner{padding:0}
+.hero.banner picture{display:block;max-width:1400px;margin:0 auto}
+.bannerimg{display:block;width:100%;height:auto}
+.hero.banner .wrap{display:block;padding-top:22px;padding-bottom:34px}
+.hero.banner .btns{justify-content:center}
+.hero.banner .mobtext{display:none}
+.hero.banner .lede{margin:10px 0 22px;font-size:1.05rem}
+.hero.banner .course{margin-bottom:0}
+@media (max-width:700px){.hero.banner .mobtext{display:block}.hero.banner .btns{justify-content:flex-start}.hero.banner .wrap{padding-top:18px}}
+
+
+.dom{width:100%;max-width:440px;justify-self:end}
+.dom text{font-family:var(--display);font-size:12.5px;fill:#fff;font-weight:600}
+.dom .cap{font-size:12px;fill:#f1d9d6;font-weight:400}
+.dom line{stroke:rgba(255,255,255,.28);stroke-width:2}
+.dom g{transform-origin:220px 205px;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}
+.dom g:nth-of-type(2){animation-delay:.08s}.dom g:nth-of-type(3){animation-delay:.16s}.dom g:nth-of-type(4){animation-delay:.24s}.dom g:nth-of-type(5){animation-delay:.32s}.dom g:nth-of-type(6){animation-delay:.4s}
+@media (prefers-reduced-motion:reduce){.dom g{animation:none}}
+.slot .sub{font-family:var(--display);font-weight:700;font-size:14px;color:var(--plum);white-space:nowrap;text-underline-offset:3px;text-decoration-color:var(--marigold);text-decoration-thickness:2px}
+.week.now{border-color:var(--plum);box-shadow:0 0 0 2px var(--plum)}
+.week.now header .wk::after{content:"This week";font-family:var(--display);font-size:13px;font-weight:700;background:var(--marigold);color:var(--plum);padding:3px 10px;border-radius:999px;margin-left:10px;vertical-align:middle}
+.exam p{margin:8px 0 0;font-size:16px;color:#f8eae8}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:16px}
+.run.sm li{grid-template-columns:96px 1fr;font-size:15.5px}
+.panel .sm-note{font-size:15px;color:#f1d9d6;margin:12px 0 0}
+.conf h3.csub{font-size:1.45rem;margin:44px 0 18px}
+.strand .sub2{font-size:15px;color:var(--muted);margin:0 0 12px}
+.strand details{margin-bottom:0}
+.task .pct small{display:block;font-family:var(--display);font-size:13px;font-weight:600;color:var(--muted);text-align:right;line-height:1.2}
+.tbtns{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:18px}.tbtns .btn{font-size:15px;padding:10px 20px}
+.task .go{display:inline-block;font-family:var(--display);font-weight:700;font-size:15px;color:var(--plum);text-underline-offset:4px;text-decoration-color:var(--marigold);text-decoration-thickness:2px}
+.gradegrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.gradegrid h3{margin:0 0 12px}
+.formula{font-family:var(--head);font-weight:700;font-size:1.25rem;color:var(--plum)}
+.scale{width:100%;border-collapse:collapse;font-size:16px;margin-top:10px}
+.scale td{padding:7px 0;border-bottom:1px solid var(--line)}
+.scale td:nth-child(2){font-family:var(--display);font-weight:700;text-align:center;width:70px}
+.scale td:last-child{text-align:right;color:var(--muted)}
+.themes .theme .dm{font-family:var(--display);font-size:13.5px;color:var(--plum);background:var(--gold-soft);border-radius:8px;padding:3px 9px;display:inline-block;margin-bottom:10px}
+.note a,.subp a,.head a{color:var(--plum);text-underline-offset:3px;text-decoration-color:var(--marigold);text-decoration-thickness:2px}
+@media (max-width:920px){.start .doc{grid-column:auto!important}.three,.gradegrid{grid-template-columns:1fr}.dom{justify-self:start;max-width:340px}}
+/* ---------- additions for class site ---------- */
+.hero.banner .titleblock{text-align:center;max-width:50em;margin:0 auto}
+.hero.banner .titleblock .course{margin:0 0 8px}
+.hero.banner h1.ttl{font-size:clamp(2rem,4.4vw,3.2rem)}
+.hero.banner .titleblock .lede{margin:12px auto 24px;max-width:38em}
+@media (max-width:700px){.hero.banner .titleblock{text-align:left}}
+.roadmap{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.term{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.term header{padding:18px 20px 14px;border-bottom:1px solid var(--line);background:#fcf7f6}
+.term header .wk{font-family:var(--display);font-size:14px;font-weight:700;color:var(--muted)}
+.term header h3{margin-top:4px}
+.wkslot{padding:14px 20px;border-bottom:1px dashed var(--line);font-size:16px;line-height:1.45}
+.wkslot:last-child{border:0}
+.wkslot .w{font-family:var(--display);font-weight:700;font-size:14px;color:var(--plum);display:block;margin-bottom:2px}
+.wkslot .out{display:block;font-family:var(--display);font-size:14px;color:var(--muted);margin-top:4px}
+.wkslot.ex{background:var(--plum);color:#fff;margin-top:auto}
+.wkslot.ex .w{color:var(--marigold)}
+.wkslot.ex b{font-family:var(--display)}
+.mod{grid-template-columns:64px 1fr auto auto}
+.mod .open+.open{margin-left:0}
+.mod .open.soft{color:var(--muted);text-decoration-color:var(--line)}
+.refs{margin:0;padding-left:22px;font-size:16.5px}
+.refs li{margin-bottom:12px;padding-left:2px}
+.consult{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:920px){.roadmap,.consult{grid-template-columns:1fr}.mod .open{grid-column:2;justify-self:start}}
+.mod{grid-template-columns:64px 1fr auto auto auto auto}
+.mod .tk{display:block;font-family:var(--display);font-weight:400;font-size:14.5px;color:var(--ink);margin-top:6px}
+.mod .tk b{font-weight:700}
+.mod .fn{display:block;font-family:var(--display);font-weight:400;font-size:14px;color:var(--muted);margin-top:3px}
+.mod .fn code{background:var(--gold-soft);color:var(--plum);font-size:13px;padding:2px 7px;border-radius:6px;overflow-wrap:anywhere}
+.mod .open.sbm{background:var(--plum);color:#fff;text-decoration:none;padding:7px 14px;border-radius:999px}
+.mod .open.sbm:hover{background:var(--plum-2)}
+.howsub{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--marigold);border-radius:var(--r);padding:22px 26px;margin-bottom:18px;font-size:16.5px}
+.howsub h3{margin-bottom:10px}
+.howsub ol{margin:0;padding-left:22px}
+.howsub li{margin-bottom:8px}
+.howsub code{background:var(--gold-soft);color:var(--plum);padding:2px 8px;border-radius:6px;overflow-wrap:anywhere}
+@media (max-width:920px){.mod{grid-template-columns:44px 1fr;row-gap:8px}.mod .open,.mod .open.sbm{grid-column:2;justify-self:start}.mod .no{grid-row:1;align-self:start}}
+
+/* further reading (weekly) */
+.mod .open.alt{color:var(--muted);text-decoration-color:var(--line)}
+.rintro{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;margin-bottom:28px;font-size:16.5px}
+.check{background:var(--gold-soft);border-radius:var(--r);padding:20px 24px;font-size:16px}
+.check h3{font-size:1.1rem;margin-bottom:8px}
+.check ul{margin:0;padding-left:18px}
+.check li{margin-bottom:4px}
+.rterm{border:1px solid var(--line);border-radius:var(--r);margin-bottom:14px;background:var(--card);overflow:hidden}
+.rterm summary{list-style:none;cursor:pointer;padding:18px 22px;font-family:var(--head);font-weight:700;font-size:1.3rem;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.rterm summary::-webkit-details-marker{display:none}
+.rterm summary::after{content:"+";font-family:var(--display);color:var(--plum);font-size:1.4rem;line-height:1}
+.rterm[open] summary::after{content:"\2013"}
+.rterm summary span{font-family:var(--display);font-weight:600;font-size:14px;color:var(--muted);margin-left:auto}
+.rterm[open] summary{border-bottom:1px solid var(--line);background:#fdf9f8}
+.rgrid{padding:6px 22px 10px}
+.rblock{padding:18px 0;border-bottom:1px dashed var(--line);scroll-margin-top:80px}
+.rblock:last-child{border:0}
+.rblock h4{font-size:1.12rem;margin-bottom:10px}
+.rblock h4 span{display:inline-block;font-family:var(--display);font-size:13px;font-weight:700;background:var(--plum);color:#fff;border-radius:999px;padding:2px 10px;margin-right:10px;vertical-align:2px}
+.rl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.rl li{border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;background:#fff}
+.rl a{font-family:var(--head);font-weight:700;font-size:1.04rem;line-height:1.3;color:var(--plum);text-decoration-color:var(--marigold);text-underline-offset:3px}
+.rl .pub{font-family:var(--display);font-size:13.5px;color:var(--muted);margin:4px 0 6px}
+.rl .why{font-size:15.5px;line-height:1.5}
+@media (max-width:920px){.rintro{grid-template-columns:1fr}.rl{grid-template-columns:1fr}}
+@media print{.rterm{break-inside:avoid}details.rterm>div{display:block}}
+
+/* ===== Seasonal artistry (Christmas -> New Year -> Lunar New Year), added by assets/season.js ===== */
+.hero.has-season .wrap{position:relative;z-index:2}
+.season-layer{position:absolute;left:0;right:0;bottom:0;z-index:1;pointer-events:none;overflow:hidden}
+.season-snow{position:absolute;inset:0;width:100%;height:100%}
+.season-wave{position:absolute;top:0;left:0;right:0;height:44px}
+.season-wave svg{display:block}
+.season-wave .lt{animation:season-glow 3.2s ease-in-out infinite}
+.season-wave .lt:nth-of-type(3n){animation-delay:1.1s}
+.season-wave .lt:nth-of-type(3n+1){animation-delay:2.1s}
+@keyframes season-glow{0%,100%{opacity:1}50%{opacity:.4}}
+.season-bubble{position:relative;display:inline-block;margin:26px auto 16px;padding:9px 20px;border-radius:18px;background:#fffaf0;color:var(--plum);font-family:var(--display);font-size:15.5px;line-height:1.35;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.season-bubble b{font-weight:700;margin-right:4px}
+.season-bubble span{color:#7a4a3a}
+.season-bubble::after{content:"";position:absolute;left:28px;bottom:-9px;border:10px solid transparent;border-bottom:0;border-top-color:#fffaf0}
+.season-lunar .season-bubble{background:#c8102e;color:#fff;border:1.5px solid #f2b705}
+.season-lunar .season-bubble span{color:#ffe7a3}
+.season-lunar .season-bubble::after{border-top-color:#c8102e}
+.season-tag{position:absolute;top:20px;width:168px;display:none}
+.season-tag-l{left:max(20px,calc((100% - 1180px)/2))}
+.season-tag-r{right:max(20px,calc((100% - 1180px)/2))}
+.season-tag .str{display:block;width:1.5px;height:26px;margin:0 auto;background:#f2b705}
+.season-tag .card{position:relative;background:#fdf1cf;color:#3a1218;border-radius:6px 6px 10px 10px;padding:18px 14px 12px;font-family:var(--display);font-size:13px;line-height:1.35;box-shadow:0 8px 20px rgba(0,0,0,.25);transform:rotate(-2deg)}
+.season-tag-r .card{transform:rotate(2deg)}
+.season-tag .card::before{content:"";position:absolute;top:6px;left:50%;width:9px;height:9px;margin-left:-4.5px;border-radius:50%;background:var(--plum);box-shadow:0 0 0 2px #f2b705}
+.season-tag .k{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#8a5a2b;margin-bottom:4px}
+.season-tag .w{display:block;font-family:var(--head);font-size:1.9rem;line-height:1.1;color:#9b1c2c}
+.season-tag .g{display:block;color:#5a3a30;margin-top:2px}
+.season-tag ol{margin:2px 0 6px;padding-left:16px}
+.season-tag li{margin-bottom:2px}
+.season-tag p{margin:0 0 6px}
+.season-tag .m{display:block;border-top:1px dashed #d8b980;padding-top:5px;font-size:11.5px;color:#8a5a2b}
+.season-lunar .season-tag .card{background:#c8102e;color:#fff4d6}
+.season-lunar .season-tag .card::before{background:#f2b705;box-shadow:0 0 0 2px #fff4d6}
+.season-lunar .season-tag .k,.season-lunar .season-tag .m{color:#ffd36b;border-color:#f2b705}
+.season-lunar .season-tag .g{color:#ffe7a3}
+.season-lunar .season-tag .w.fu{font-size:3rem;color:#f2b705;text-align:center;transform:rotate(180deg)}
+@media (min-width:1240px){.season-tag{display:block}}
+@media (max-width:700px){.season-bubble{font-size:14px;margin-top:22px}}
+@media (prefers-reduced-motion:reduce){.season-wave .lt{animation:none}}
+@media print{.season-layer,.season-bubble{display:none}}
+
+.start .doc .go2{display:block;margin-top:10px;font-family:var(--display,system-ui);font-weight:600;font-size:15.5px}
+.start .doc .go2 a{color:var(--plum,#5c0f1c);text-decoration:none;border-bottom:2px solid var(--marigold,#f2b705);padding-bottom:1px}
+.start .doc .go2 a:hover{color:#000}
+.start div.doc .go2:first-of-type{margin-top:auto}
+
+.season-tag .w.sm{font-size:1.25rem;line-height:1.2;margin:2px 0}
+.season-tag .w.cj{font-size:3rem;color:#f2b705;text-align:center}
+.mod .lk .open.alt{order:5}
+
+/* ---------- World Literature banner: title over the panorama ---------- */
+.hero.banner .stage{position:relative;max-width:1400px;margin:0 auto}
+.hero.banner .stage picture{max-width:none}
+.hero.banner .stage::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse 46% 40% at 50% 47%,rgba(30,4,8,.72) 0%,rgba(30,4,8,.45) 45%,rgba(30,4,8,0) 78%)}
+.overlay{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 4%;transform:translateY(-3%)}
+.overlay .code{font-family:"Cinzel",Georgia,serif;font-weight:700;letter-spacing:.42em;padding-left:.42em;
+  font-size:clamp(.8rem,1.9vw,1.55rem);color:#fbe7a6;text-shadow:0 2px 6px rgba(0,0,0,.85);margin:0 0 .25em}
+.overlay .code::before,.overlay .code::after{content:"";display:inline-block;vertical-align:middle;width:clamp(18px,4vw,64px);height:1px;margin:0 .7em;
+  background:linear-gradient(90deg,rgba(242,183,5,0),#f2d27a,rgba(242,183,5,0))}
+.overlay .big{margin:0;font-family:"Cinzel Decorative","Cinzel",Georgia,serif;font-weight:900;line-height:1.02;letter-spacing:.02em;
+  font-size:clamp(1.9rem,6.6vw,5.6rem);
+  background:linear-gradient(180deg,#fff6d6 0%,#f7d77b 38%,#d79a1c 62%,#fbe3a0 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 3px 2px rgba(40,6,10,.9)) drop-shadow(0 0 18px rgba(0,0,0,.55))}
+.overlay .tag{margin:.55em 0 0;font-family:var(--head);font-style:italic;color:#fff3dc;font-size:clamp(.78rem,1.6vw,1.3rem);text-shadow:0 2px 6px rgba(0,0,0,.9)}
+@media (max-width:700px){.hero.banner .stage::after{background:radial-gradient(ellipse 70% 52% at 50% 48%,rgba(30,4,8,.75),rgba(30,4,8,0) 85%)}}
+.mod.wl{grid-template-columns:64px minmax(0,1fr) minmax(0,1.05fr)}
+.mod .lk{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:flex-end}
+.mod .lk .open{grid-column:auto;justify-self:auto;white-space:nowrap}
+.mod .lk .sbm{order:9}
+@media (max-width:920px){.mod.wl{grid-template-columns:44px 1fr}.mod .lk{grid-column:2;justify-content:flex-start}}
+.mod .open.qz{background:var(--gold-soft)}
+.mod .open.vid{background:#f8efee}
+.texts{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:8px}
+.texts a{display:block;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;background:#fff}
+.texts a:hover{border-color:var(--plum-2)}
+.texts b{display:block;font-family:var(--head)}
+.texts span{display:block;font-size:15px;color:var(--muted)}
+/* ---------- deadlines and task buttons ---------- */
+.due{font-family:var(--display);font-size:13px;font-weight:700;color:var(--plum);background:var(--gold-soft);border:1px solid #ecd48a;border-radius:999px;padding:2px 10px;white-space:nowrap}
+.mod .lk .act{order:9;display:inline-flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:flex-end}
+@media (max-width:920px){.mod .lk .act{justify-content:flex-start}}
+.mod .lk .open.task{background:#fff;color:var(--plum);text-decoration:none;padding:6px 14px;border-radius:999px;border:1.5px solid var(--plum)}
+.mod .lk .open.task:hover{background:var(--plum);color:#fff}
+.tpage .open,.pol .open{font-family:var(--display);font-weight:700;font-size:15px;color:var(--plum);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--marigold);text-decoration-thickness:2px}
+.tpage .open.alt{color:var(--muted);text-decoration-color:var(--line)}
+.mod{scroll-margin-top:84px}
+.mod:target{box-shadow:inset 0 0 0 3px var(--marigold)}
+.pol .open{display:inline-block;margin-top:12px}
+.pfl{margin:8px 0 8px 18px;padding:0}.pfl li{margin:3px 0}.pol code{font-size:13px;background:#fff4d6;padding:1px 5px;border-radius:4px;word-break:break-all}
+/* ---------- tasks page ---------- */
+.tpage{padding:56px 0 12px}
+.tterm{font-size:clamp(1.5rem,3vw,2rem);margin:44px 0 16px;color:var(--plum)}
+.tterm span{display:block;font-family:var(--display);font-size:14px;font-weight:600;color:var(--muted);letter-spacing:.04em;margin-top:4px}
+.tcard{background:var(--card,#fff);border:1px solid var(--line);border-radius:var(--r);padding:22px 26px;margin-bottom:18px;scroll-margin-top:84px}
+.tcard:target{box-shadow:0 0 0 3px var(--marigold)}
+.thd{display:flex;gap:16px;align-items:center;margin-bottom:6px}
+.thd .no{font-family:var(--display);font-weight:700;font-size:1.6rem;color:var(--marigold);min-width:2.2ch}
+.thd .wk{font-family:var(--display);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.thd h3{margin:2px 0 0}
+.tsec h4{font-size:1.05rem;margin:16px 0 6px;color:var(--plum)}
+.tsec ol{margin:0;padding-left:22px}.tsec li{margin-bottom:6px;font-size:16.5px}
+.tsec table{border-collapse:collapse;width:100%;max-width:560px;font-size:16px}
+.tsec td{padding:7px 0;border-bottom:1px solid var(--line)}
+.tsec td:last-child{text-align:right;font-family:var(--display);font-weight:700;color:var(--plum);width:5em}
+.tsec tr.tot td{border-bottom:0;border-top:2px solid var(--plum);font-weight:700;padding-top:9px}
+.tsec code{font-size:14.5px;word-break:break-all}
+.tft{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;border-top:1px solid var(--line);margin-top:16px;padding-top:14px}
+.tdue{font-size:15px;color:var(--muted);margin-right:auto}
+.tdue b{color:var(--plum);font-family:var(--display)}
+.tft .open.subm{background:var(--plum);color:#fff;text-decoration:none;padding:7px 14px;border-radius:999px}
+.tft .open.subm:hover{background:var(--plum-2)}
+.tjump{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px}
+.hero.banner h1.ttl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- additions for PHDENG 3317 ---------- */
+.overlay .big{font-size:clamp(1.5rem,4.6vw,4rem);line-height:1.04}
+.overlay .big span{display:block;font-size:.62em;letter-spacing:.06em}
+.roadmap.two{grid-template-columns:1fr 1fr}
+.wkslot.ses{background:var(--gold-soft)}
+.wkslot.ses .w{color:var(--plum)}
+.wkslot .d{font-family:var(--display);font-weight:700;color:var(--plum)}
+.dt{font-family:var(--display);font-weight:600;color:var(--muted);font-size:14px}
+.mod .rd{display:block;font-family:var(--body);font-size:15px;color:var(--muted);margin-top:4px}
+.mod .rd b{font-family:var(--display);font-weight:600;color:var(--ink);font-size:14px}
+.datebox{background:var(--gold-soft);border-radius:var(--r);padding:14px 20px;margin:0 0 18px;font-size:16px}
+.datebox b{font-family:var(--display);color:var(--plum)}
+.dbs{width:100%;border-collapse:collapse;font-size:16px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.dbs th{font-family:var(--display);font-size:14px;text-align:left;background:var(--plum);color:#fff;padding:12px 16px}
+.dbs td{padding:11px 16px;border-top:1px solid var(--line);vertical-align:top}
+.dbs td:first-child{font-family:var(--display);font-weight:600;width:34%}
+.dbs a{color:var(--plum);text-underline-offset:3px;text-decoration-color:var(--marigold);text-decoration-thickness:2px}
+.refs2 li{padding:9px 0;border-top:1px solid var(--line);font-size:16px;padding-left:2.2em;text-indent:-2.2em}
+.refs2{list-style:none;margin:0;padding:0 24px 18px}
+.refs2 a{color:var(--plum);word-break:break-all}
+.eqt{width:100%;border-collapse:collapse;font-size:16px;margin-top:10px}
+.eqt td,.eqt th{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left}
+.eqt th{font-family:var(--display);font-size:14px;color:var(--muted)}
+.eqt td:nth-child(2){font-family:var(--display);font-weight:700}
+.eqt tr.pass td{background:var(--gold-soft)}
+@media (max-width:920px){.roadmap.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Sections">
+  <div class="wrap">
+    <a class="brand" href="index.html">PHDENG 3317</a>
+    <ul>
+      <li><a href="index.html">Course site</a></li>
+      <li><a href="#t-midterm">Midterm</a></li>
+      <li><a href="#t-final">Final</a></li>
+      <li><a href="#t-scoring">How tasks are scored</a></li>
+      <li><a href="index.html#modules">Modules</a></li>
+    </ul>
+  </div>
+</nav>
+<main class="tpage"><div class="wrap">
+  <div class="head">
+    <h2>Tasks and rubrics</h2>
+    <p>Every graded task in one place, with its steps, its deadline and the analytic rubric it is scored with. Save each task as a Word file or PDF named as shown, and upload it with the module’s <b>Submit task</b> button.</p>
+    <div class="tjump"><a class="open" href="#t-midterm">Midterm</a><a class="open" href="#t-final">Final</a><a class="open" href="#t-scoring">How tasks are scored</a><a class="open alt" href="index.html#modules">Back to the modules</a></div>
+  </div>
+  <div class="howsub" id="t-scoring">
+    <h3>How tasks are scored</h3>
+    <ol>
+      <li>Each rubric criterion is rated <b>4</b> (Exemplary), <b>3</b> (Proficient), <b>2</b> (Developing) or <b>1</b> (Beginning). The task score is the weighted average: <b>Score (%) = Σ (weight × rating ÷ 4)</b>.</li>
+      <li>The score is converted to the University scale with <b>Grade % = 60 + 40 × (score ÷ 100)</b>. Proficient across the board (75%) earns 90, the lowest passing grade for PhD.</li>
+      <li>Work with plagiarism, fabricated or unverifiable citations, or undisclosed AI-generated analysis is not scored. Work outside the word range by more than 10% loses 5%; work below the required number of sources has its scholarship criterion capped at Developing.</li>
+      <li>Format for every task: Word file or PDF, Times New Roman or Arial 12 pt, double-spaced, APA 7th edition, with an AI-use disclosure statement on every major output. Late work loses 5% per day unless an extension was arranged before the deadline.</li>
+    </ol>
+  </div>
+  <h2 class="tterm" id="t-midterm">Midterm Period<span>Modules 01–05 · Days 1–14</span></h2>
+<article class="tcard" id="t-m01"><div class="thd"><span class="no">01</span><div><span class="wk">Syllabus Week 1 · Session 1</span><h3>Orientation and Mapping the Field</h3></div></div><div class="tsec"><h4>Positionality Statement · 500 words, individual</h4><ol><li>Write a 500-word positionality statement answering: <i>How do my own identities shape how I read world literature?</i></li><li>Name at least two identities you hold (for example, national, linguistic, religious, professional, generational) and explain how each could shape your interpretation of a text from another culture.</li><li>Refer to at least one concept from the module readings.</li><li>Attach your one-page concept map (essentialism, constructivism, narrative identity, positionality) as a second page.</li><li>Name your file <code>PHDENG3317-M01-Surname-FirstName</code> and upload it with <b>Submit task</b>.</li></ol><h4>Positionality Statement rubric</h4><table><tr><td>Self-awareness: names identities precisely and shows how each could shape interpretation</td><td>40%</td></tr><tr><td>Use of concepts: uses a module concept accurately to deepen reflection</td><td>30%</td></tr><tr><td>Concept map and writing: clear map; concise, polished prose</td><td>30%</td></tr><tr class="tot"><td>Total</td><td>100%</td></tr></table></div><div class="tft"><span class="tdue"><b>Deadline: <span class="x" data-day="3">Day 3</span></b></span><a class="open subm" href="https://drive.google.com/drive/folders/1Jhqi4BDDn_3cE05fyDQquTtbnJteYvSJ" target="_blank" rel="noopener">Submit task</a><a class="open alt" href="index.html#m-01">Back to module</a></div></article>
+<article class="tcard" id="t-m02"><div class="thd"><span class="no">02</span><div><span class="wk">Syllabus Weeks 2–3 · Session 1</span><h3>Theorizing Identity: Self, Narrative and Recognition</h3></div></div><div class="tsec"><h4>Critical Response Paper 1 · 1,500 words, individual</h4><ol><li>Write a 1,500-word critical response paper applying one theory of identity (Ricoeur, Taylor or Appiah) to one primary text from this module.</li><li>State a clear argument in your first paragraph.</li><li>Use at least three short quotations from the primary text and engage directly with the theorist’s own words.</li><li>End with one question your reading opens for further research.</li><li>Name your file <code>PHDENG3317-M02-Surname-FirstName</code> and upload it with <b>Submit task</b>.</li></ol><h4>Critical Response Paper and Case-Study Brief rubric</h4><table><tr><td>Argument: original, arguable thesis sustained throughout</td><td>25%</td></tr><tr><td>Use of theory: theory drives the analysis and is applied with nuance</td><td>25%</td></tr><tr><td>Textual evidence: well-chosen passages, closely read</td><td>25%</td></tr><tr><td>Organization and style: logical, concise, scholarly prose</td><td>15%</td></tr><tr><td>APA and integrity: flawless APA; AI-use disclosure included</td><td>10%</td></tr><tr class="tot"><td>Total</td><td>100%</td></tr></table></div><div class="tft"><span class="tdue"><b>Deadline: <span class="x" data-day="6">Day 6</span></b></span><a class="open subm" href="https://drive.google.com/drive/folders/1cEBUDdgNm0khTalWJVePmNhL050otllW" target="_blank" rel="noopener">Submit task</a><a class="open alt" href="index.html#m-02">Back to module</a></div></article>
+<article class="tcard" id="t-m03"><div class="thd"><span class="no">03</span><div><span class="wk">Syllabus Weeks 4–5 · Session 1</span><h3>World Literature as a Construct</h3></div></div><div class="tsec"><h4>Critical Response Paper 2 · 1,500 words, individual</h4><ol><li>Write a 1,500-word critical response paper tracing the global circulation of one Asian or Philippine literary text.</li><li>Document at least four kinds of evidence: translations, international editions, prizes or longlists, reviews in foreign outlets, or inclusion in syllabi or anthologies.</li><li>Interpret the evidence using at least two models of world literature from the module.</li><li>Argue how circulation has shaped the identity the text is now taken to represent.</li><li>Name your file <code>PHDENG3317-M03-Surname-FirstName</code> and upload it with <b>Submit task</b>.</li></ol><h4>Critical Response Paper and Case-Study Brief rubric</h4><table><tr><td>Argument: original, arguable thesis sustained throughout</td><td>25%</td></tr><tr><td>Use of theory: theory drives the analysis and is applied with nuance</td><td>25%</td></tr><tr><td>Textual evidence: well-chosen passages, closely read</td><td>25%</td></tr><tr><td>Organization and style: logical, concise, scholarly prose</td><td>15%</td></tr><tr><td>APA and integrity: flawless APA; AI-use disclosure included</td><td>10%</td></tr><tr class="tot"><td>Total</td><td>100%</td></tr></table></div><div class="tft"><span class="tdue"><b>Deadline: <span class="x" data-day="7">Day 7</span></b></span><a class="open subm" href="https://drive.google.com/drive/folders/1l7RM3-iphm9RLrdmDm4pHDFX4dkUXQHf" target="_blank" rel="noopener">Submit task</a><a class="open alt" href="index.html#m-03">Back to module</a></div></article>
+<article class="tcard" id="t-m04"><div class="thd"><span class="no">04</span><div><span class="wk">Syllabus Weeks 6–7 · Session 2</span><h3>Colonial, Postcolonial and Decolonial Identities</h3></div></div><div class="tsec"><h4>Research Proposal · 2,000 words, individual</h4><ol><li>Book a 15-minute online consultation with your professor before you finalize your research topic.</li><li>Write a 2,000-word research proposal for your final research article.</li><li>Include a working title, research problem and questions, a review of related scholarship (at least 8 sources), theoretical framework, corpus (at least one Asian or Philippine text), method, significance, and a named target journal or conference.</li><li>Your topic must deal with the construction of identity in literature and may build on any module of the course.</li><li>Name your file <code>PHDENG3317-M04-Surname-FirstName</code> and upload it with <b>Submit task</b>.</li></ol><h4>Research Proposal and Framework and Method Draft rubric</h4><table><tr><td>Problem and questions: significant, focused problem; researchable questions</td><td>20%</td></tr><tr><td>Review of scholarship: identifies a real gap in current debates</td><td>20%</td></tr><tr><td>Framework: concepts precisely defined and fitted to the corpus</td><td>25%</td></tr><tr><td>Corpus and method: justified corpus; clear, feasible method</td><td>25%</td></tr><tr><td>Venue, style and APA: apt target venue; polished; flawless APA</td><td>10%</td></tr><tr class="tot"><td>Total</td><td>100%</td></tr></table></div><div class="tft"><span class="tdue"><b>Deadline: <span class="x" data-day="11">Day 11</span></b></span><a class="open subm" href="https://drive.google.com/drive/folders/1tFlGIS_usMzpwu5oh9xuvKqR1tEC8CU2" target="_blank" rel="noopener">Submit task</a><a class="open alt" href="index.html#m-04">Back to module</a></div></article>
+<article class="tcard" id="t-m05"><div class="thd"><span class="no">05</span><div><span class="wk">Syllabus Week 8 · Session 2</span><h3>Nation, Narration and Collective Memory</h3></div></div><div class="tsec"><h4>Annotated Bibliography · 15+ sources, individual</h4><ol><li>Compile an annotated bibliography of at least 15 peer-reviewed sources for your research article.</li><li>At least 60% of the sources should be published 2021–2026; foundational theory may be added beyond the 15.</li><li>Write a 150–200-word annotation for each entry: summary, key argument, method, and how you will use it.</li><li>Use APA 7th edition and group entries under headings (theory, primary-text criticism, context).</li><li>Name your file <code>PHDENG3317-M05-Surname-FirstName</code> and upload it with <b>Submit task</b>.</li></ol><h4>Annotated Bibliography rubric</h4><table><tr><td>Quality and currency of sources: 15+ peer-reviewed; 60%+ from 2021–2026; well matched to topic</td><td>35%</td></tr><tr><td>Annotations: summary, argument, method and use, all precise</td><td>45%</td></tr><tr><td>Organization and APA: logical groups; flawless APA</td><td>20%</td></tr><tr class="tot"><td>Total</td><td>100%</td></tr></table></div><div class="tft"><span class="tdue"><b>Deadline: <span class="x" data-day="13">Day 13</span></b></span><a class="open subm" href="https://drive.google.com/drive/folders/1maGW2u5Vy6QyUCmFf_9YkeccXlctI63i" target="_blank" rel="noopener">Submit task</a><a class="open alt" href="index.html#m-05">Back to module</a></div></article>
+<article class="tcard" id="t-seminar"><div class="thd"><span class="no">SL</span><div><span class="wk">Sessions 1–3</span><h3>Seminar Leadership</h3></div></div><div class="tsec"><h4>About 15 minutes, once during Sessions 1 to 3</h4><ol><li>Your session and module are assigned in Session 1.</li><li>Prepare a precise summary of the assigned reading and two or three sharp discussion questions.</li><li>Lead the discussion: draw in your classmates and build on their points rather than lecturing.</li><li>Close with a short synthesis that links the discussion to the course themes.</li></ol><h4>Seminar Leadership rubric</h4><table><tr><td>Preparation: precise summary and sharp questions on the reading</td><td>30%</td></tr><tr><td>Facilitation: draws in most classmates; builds on their points</td><td>40%</td></tr><tr><td>Synthesis: closes with an insight that links to course themes</td><td>30%</td></tr><tr class="tot"><td>Total</td><td>100%</td></tr></table></div><div class="tft"><span class="tdue">Counts toward Class Standing (20%) for the period of your session</span></div></article>
+<article class="tcard" id="t-midexam"><div class="thd"><span class="no">ME</span><div><span class="wk">Syllabus Week 9 · released at Session 2</span><h3>Midterm Examination</h3></div></div><div class="tsec"><h4>Take-home comparative critical essay and recorded oral defense</h4><ol><li>The examination document is released and explained at Session 2 (<span class="x" data-day="8">Day 8</span>).</li><li>Write a comparative critical essay of 2,500–3,000 words that synthesizes theories from Modules 01–05 in a sustained argument about identity in two literary texts from different regions.</li><li>Record an 8–10-minute oral defense answering the questions in the examination document.</li><li>Attach your Turnitin report. Follow the submission instructions in the examination document.</li></ol><h4>Midterm Essay rubric (Part I, 80 points)</h4><table><tr><td>Thesis and argument</td><td>25%</td></tr><tr><td>Command of theory</td><td>25%</td></tr><tr><td>Close reading</td><td>25%</td></tr><tr><td>Comparison and reception</td><td>12.5%</td></tr><tr><td>Scholarship, style and APA</td><td>12.5%</td></tr><tr class="tot"><td>Total</td><td>100%</td></tr></table><h4>Oral Defense rubric (Part II, 20 points)</h4><table><tr><td>Accuracy and depth</td><td>40%</td></tr><tr><td>Critical awareness</td><td>30%</td></tr><tr><td>Communication</td><td>30%</td></tr><tr class="tot"><td>Total</td><td>100%</td></tr></table></div><div class="tft"><span class="tdue"><b>Deadline: <span class="x" data-day="14">Day 14</span></b></span></div></article>
+  <h2 class="tterm" id="t-final">Final Period<span>Modules 06–12 · Days 15–30</span></h2>
+<article class="tcard" id="t-m06"><div class="thd"><span class="no">06</span><div><span class="wk">Syllabus Weeks 10–11 · Session 3</span><h3>Diaspora, Migration and Transnational Selves</h3></div></div><div class="tsec"><h4>Critical Response Paper 3 · 1,500 words, individual</h4><ol><li>Write a 1,500-word critical response paper reading one diasporic text through one diaspora theory from the module.</li><li>If you choose a non-Filipino text, include one paragraph comparing it with Bulosan’s <i>America Is in the Heart</i>.</li><li>Use at least three quotations from the primary text and two from theory.</li><li>Name your file <code>PHDENG3317-M06-Surname-FirstName</code> and upload it with <b>Submit task</b>.</li></ol><h4>Critical Response Paper and Case-Study Brief rubric</h4><table><tr><td>Argument: original, arguable thesis sustained throughout</td><td>25%</td></tr><tr><td>Use of theory: theory drives the analysis and is applied with nuance</td><td>25%</td></tr><tr><td>Textual evidence: well-chosen passages, closely read</td><td>25%</td></tr><tr><td>Organization and style: logical, concise, scholarly prose</td><td>15%</td></tr><tr><td>APA and integrity: flawless APA; AI-use disclosure included</td><td>10%</td></tr><tr class="tot"><td>Total</td><td>100%</td></tr></table></div><div class="tft"><span class="tdue"><b>Deadline: <span class="x" data-day="17">Day 17</span></b></span><a class="open subm" href="https://drive.google.com/drive/folders/17g74cq6qpu3SwoOmxOsCS0Re_fn-rkcM" target="_blank" rel="noopener">Submit task</a><a class="open alt" href="index.html#m-06">Back to module</a></div></article>
+<article class="tcard" id="t-m07"><div class="thd"><span class="no">07</span><div><span class="wk">Syllabus Week 12 · Session 3</span><h3>Language, Translation and Multilingual Identities</h3></div></div><div class="tsec"><h4>Framework and Method Draft · 2,000–2,500 words, individual</h4><ol><li>Submit a 2,000–2,500-word draft of the theoretical framework and methodology section of your research article.</li><li>Explain the concepts you will use, why they fit your corpus, and how you will select and analyze passages.</li><li>Revise your research question if your reading since the proposal has changed it, and say how.</li><li>Name your file <code>PHDENG3317-M07-Surname-FirstName</code> and upload it with <b>Submit task</b>.</li></ol><h4>Research Proposal and Framework and Method Draft rubric</h4><table><tr><td>Problem and questions: significant, focused problem; researchable questions</td><td>20%</td></tr><tr><td>Review of scholarship: identifies a real gap in current debates</td><td>20%</td></tr><tr><td>Framework: concepts precisely defined and fitted to the corpus</td><td>25%</td></tr><tr><td>Corpus and method: justified corpus; clear, feasible method</td><td>25%</td></tr><tr><td>Venue, style and APA: apt target venue; polished; flawless APA</td><td>10%</td></tr><tr class="tot"><td>Total</td><td>100%</td></tr></table></div><div class="tft"><span class="tdue"><b>Deadline: <span class="x" data-day="19">Day 19</span></b></span><a class="open subm" href="https://drive.google.com/drive/folders/1j6Z82tGLSjsE-us__Li-eZqAJd2IeyiL" target="_blank" rel="noopener">Submit task</a><a class="open alt" href="index.html#m-07">Back to module</a></div></article>
+<article class="tcard" id="t-m08"><div class="thd"><span class="no">08</span><div><span class="wk">Syllabus Week 13 · Session 3</span><h3>Intersectional Identities: Gender, Sexuality, Race and Class</h3></div></div><div class="tsec"><h4>Peer Review Report · 1,000–1,200 words, individual</h4><ol><li>Download your assigned classmate’s framework and method draft (pairs are assigned at Session 3).</li><li>Write a 1,000–1,200-word peer review using the journal reviewer template below.</li><li>Summarize the draft’s argument, identify its two main strengths and its two most important weaknesses, and give specific, actionable suggestions.</li><li>Keep the tone professional and constructive, as you would for a journal.</li><li>Name your file <code>PHDENG3317-M08-Surname-FirstName</code> and upload it with <b>Submit task</b>.</li></ol><h4>Journal reviewer template</h4><ol><li><b>Summary.</b> In three to five sentences, what does the draft argue and how?</li><li><b>Contribution.</b> What could this article add to scholarship on identity in world literature?</li><li><b>Strengths.</b> Name two, with page references.</li><li><b>Weaknesses.</b> Name the two most important, with page references.</li><li><b>Framework and method.</b> Are the concepts well defined and suited to the corpus? Is the method clear and feasible?</li><li><b>Specific suggestions.</b> List at least five concrete revisions.</li><li><b>Recommendation.</b> As a journal reviewer would: accept, minor revision, major revision, or revise and resubmit, with one sentence of reasons.</li></ol><h4>Peer Review Report rubric</h4><table><tr><td>Accuracy of summary: captures the argument precisely</td><td>20%</td></tr><tr><td>Strengths and weaknesses: identifies the most important issues with evidence</td><td>35%</td></tr><tr><td>Suggestions: specific, actionable, with page references</td><td>35%</td></tr><tr><td>Tone: professional and constructive throughout</td><td>10%</td></tr><tr class="tot"><td>Total</td><td>100%</td></tr></table></div><div class="tft"><span class="tdue"><b>Deadline: <span class="x" data-day="21">Day 21</span></b></span><a class="open subm" href="https://drive.google.com/drive/folders/1P7ZkAbTH37JvyCuKOVLaeK3O2Yu_r3pd" target="_blank" rel="noopener">Submit task</a><a class="open alt" href="index.html#m-08">Back to module</a></div></article>
+<article class="tcard" id="t-m09"><div class="thd"><span class="no">09</span><div><span class="wk">Syllabus Week 14 · Session 4</span><h3>Ethnic, Minority and Regional Identities in Asian Literatures</h3></div></div><div class="tsec"><h4>Case-Study Brief · 1,000 words, individual</h4><ol><li>Write a 1,000-word case-study brief comparing how ethnic or minority identity is constructed in two Asian literatures.</li><li>Use at least one of the module’s regional articles and either Hau or Chen.</li><li>End with one implication for your own research article.</li><li>Name your file <code>PHDENG3317-M09-Surname-FirstName</code> and upload it with <b>Submit task</b>.</li></ol><h4>Critical Response Paper and Case-Study Brief rubric</h4><table><tr><td>Argument: original, arguable thesis sustained throughout</td><td>25%</td></tr><tr><td>Use of theory: theory drives the analysis and is applied with nuance</td><td>25%</td></tr><tr><td>Textual evidence: well-chosen passages, closely read</td><td>25%</td></tr><tr><td>Organization and style: logical, concise, scholarly prose</td><td>15%</td></tr><tr><td>APA and integrity: flawless APA; AI-use disclosure included</td><td>10%</td></tr><tr class="tot"><td>Total</td><td>100%</td></tr></table></div><div class="tft"><span class="tdue"><b>Deadline: <span class="x" data-day="24">Day 24</span></b></span><a class="open subm" href="https://drive.google.com/drive/folders/1JH2vT66j4coAy8IWxSoE2YLxDDX4NFuy" target="_blank" rel="noopener">Submit task</a><a class="open alt" href="index.html#m-09">Back to module</a></div></article>
+<article class="tcard" id="t-m10"><div class="thd"><span class="no">10</span><div><span class="wk">Syllabus Week 15 · Session 4</span><h3>Emergent Identities: Posthuman, Digital and Ecological Selves</h3></div></div><div class="tsec"><h4>Full Article Draft · 4,000–5,000 words, individual</h4><ol><li>Submit the full draft of your research article (4,000–5,000 words, excluding references).</li><li>Include every section: introduction, review of related scholarship, theoretical framework and method, analysis and discussion, and conclusion.</li><li>Attach a one-paragraph AI-use disclosure statement.</li><li>Your professor returns written feedback within 48 hours.</li><li>Name your file <code>PHDENG3317-M10-Surname-FirstName</code> and upload it with <b>Submit task</b>.</li></ol><p style="font-size:16px;margin:14px 0 0">The full draft counts toward Research outputs (50%) and comes back with written feedback. Check it against the Final Research Article rubric in Module 12 before you submit.</p></div><div class="tft"><span class="tdue"><b>Deadline: <span class="x" data-day="25">Day 25</span></b></span><a class="open subm" href="https://drive.google.com/drive/folders/1o0sMf-coU-z1qZwiUGcmL41gTgSiOvFO" target="_blank" rel="noopener">Submit task</a><a class="open alt" href="index.html#m-10">Back to module</a></div></article>
+<article class="tcard" id="t-m11"><div class="thd"><span class="no">11</span><div><span class="wk">Syllabus Weeks 16–17 · Session 4</span><h3>Research Colloquium</h3></div></div><div class="tsec"><h4>Reflective Research Journal · 1,200 words, individual</h4><ol><li>Present your article in progress at the Session 4 colloquium: 10 minutes, at most 10 slides. Upload your slides to the submission folder a day before Session 4 (Day 21).</li><li>Complete the colloquium peer evaluation form for each presenter.</li><li>After the colloquium, write a 1,200-word reflective research journal covering what the course changed in your understanding of identity and literature, the most useful feedback you received and how you will act on it, and one implication for your teaching or research practice.</li><li>Name your file <code>PHDENG3317-M11-Surname-FirstName</code> and upload it with <b>Submit task</b>.</li></ol><h4>Colloquium Presentation rubric</h4><table><tr><td>Argument and clarity: one clear argument, well structured</td><td>35%</td></tr><tr><td>Evidence and framework: well-chosen passages and concepts</td><td>30%</td></tr><tr><td>Delivery and timing: confident; within 10 minutes; clean slides</td><td>15%</td></tr><tr><td>Response to questions: thoughtful, precise answers</td><td>20%</td></tr><tr class="tot"><td>Total</td><td>100%</td></tr></table><h4>Reflective Research Journal rubric</h4><table><tr><td>Depth of reflection: specific, honest insight into changed thinking</td><td>40%</td></tr><tr><td>Use of feedback: concrete revision plan from feedback</td><td>30%</td></tr><tr><td>Implications for practice: specific, well-argued implication</td><td>30%</td></tr><tr class="tot"><td>Total</td><td>100%</td></tr></table></div><div class="tft"><span class="tdue"><b>Deadline: <span class="x" data-day="27">Day 27</span></b></span><a class="open subm" href="https://drive.google.com/drive/folders/1ix27eiE1PLh5WXkZpd90JXbfCMpx3N2x" target="_blank" rel="noopener">Submit task</a><a class="open alt" href="index.html#m-11">Back to module</a></div></article>
+<article class="tcard" id="t-m12"><div class="thd"><span class="no">12</span><div><span class="wk">Syllabus Week 18 · Session 4</span><h3>Final Research Article and Oral Defense</h3></div></div><div class="tsec"><h4>Final Research Article · 4,000–5,000 words, individual</h4><ol><li>Submit the final research article that meets every Final Research Paper Requirement below, with its Turnitin report and AI-use disclosure.</li><li>Submit a 10–12-minute recorded oral defense answering the questions released in the Final Examination document.</li><li>This is the Final Examination. It is scored with the Final Research Article rubric (80 points) and the Oral Defense rubric (20 points).</li><li>Name your file <code>PHDENG3317-M12-Surname-FirstName</code> and upload it with <b>Submit task</b>.</li></ol><h4>Final Research Paper Requirements</h4><ol><li>An original research article on constructs of identity in world literature, preferably comparative and with at least one Asian or Philippine text in the corpus.</li><li>Written individually. Co-authorship with a classmate only with the professor’s approval and a signed author contribution statement.</li><li>The structure of a humanities research article: introduction, review of related scholarship, theoretical framework and method, analysis and discussion, conclusion. IMRaD for empirical or literature-pedagogy studies.</li><li>4,000–5,000 words (about 15–18 pages, double-spaced, letter-sized paper), excluding references.</li><li>At least 20 references in APA 7th edition; at least 60% peer-reviewed works published 2021–2026. Classic theoretical sources may be added.</li><li>A named target journal (Scopus, Web of Science, ACI or CHED-recognized) or research conference, with the paper formatted to its author guidelines (CMO No. 15, s. 2019).</li><li>Passes Turnitin within the Graduate School’s similarity threshold and includes an AI-use disclosure statement.</li></ol><h4>Final Research Article rubric (Part I, 80 points)</h4><table><tr><td>Originality, contribution and significance</td><td>18.75%</td></tr><tr><td>Framework and method</td><td>18.75%</td></tr><tr><td>Depth of analysis</td><td>25%</td></tr><tr><td>Current scholarship</td><td>12.5%</td></tr><tr><td>Organization, style, APA and venue fit</td><td>12.5%</td></tr><tr><td>Revision, with a revision memo</td><td>12.5%</td></tr><tr class="tot"><td>Total</td><td>100%</td></tr></table><h4>Oral Defense rubric (Part II, 20 points)</h4><table><tr><td>Accuracy and depth</td><td>40%</td></tr><tr><td>Critical awareness</td><td>30%</td></tr><tr><td>Communication</td><td>30%</td></tr><tr class="tot"><td>Total</td><td>100%</td></tr></table></div><div class="tft"><span class="tdue"><b>Deadline: <span class="x" data-day="30">Day 30</span></b></span><a class="open subm" href="https://drive.google.com/drive/folders/1iiyGiIrI0PDzmaf6EMMuYFwnOK7JKjBT" target="_blank" rel="noopener">Submit task</a><a class="open alt" href="index.html#m-12">Back to module</a></div></article>
+</div></main>
+<footer><div class="wrap">
+  <p>PHDENG 3317 Constructs of Identity in World Literature · UPHSD Graduate School · 2nd Semester, AY 2026–2027. For dates and deadlines, the course site takes precedence over the modules and other course files.</p>
+</div></footer>
+<script src="assets/course.js"></script>
+</body>
+</html>
